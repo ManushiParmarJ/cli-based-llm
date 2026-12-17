@@ -1,0 +1,7 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.log
+tests/
+local.settings.json
